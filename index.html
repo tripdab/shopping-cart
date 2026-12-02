@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>Корзина товаров</title>
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <section class="section-cart">
+      <header class="section-cart__header">
+        <div class="container">
+          <h1 class="title title--main">Корзина товаров</h1>
+        </div>
+      </header>
+      <div class="section-cart__body">
+        <div class="container">
+          <section class="cart">
+            <header class="cart__header">
+              <div class="cart__header-title">наименование</div>
+              <div class="cart__header-count">количество</div>
+              <div class="cart__header-cost">стоимость</div>
+            </header>
+
+            <article class="product">
+              <div class="product__img">
+                <img
+                  class="product__pic"
+                  src="./img/products/macbook.jpg"
+                  alt="Apple MacBook Air 13" />
+              </div>
+              <div class="product__title">Apple MacBook Air 13</div>
+              <div class="product__count">
+                <div class="count">
+                  <div class="count__box">
+                    <input
+                      type="number"
+                      class="count__input"
+                      min="1"
+                      max="100"
+                      value="1"
+                      aria-label="Количество товара" />
+                  </div>
+                  <div class="count__controls">
+                    <button
+                      type="button"
+                      class="count__up"
+                      aria-label="Увеличить количество">
+                      <img
+                        class="count__icon"
+                        src="./img/icons/icon-up.svg"
+                        alt="" />
+                    </button>
+                    <button
+                      type="button"
+                      class="count__down"
+                      aria-label="Уменьшить количество">
+                      <img
+                        class="count__icon"
+                        src="./img/icons/icon-down.svg"
+                        alt="" />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="product__price">110 000 руб.</div>
+              <div class="product__controls">
+                <button
+                  type="button"
+                  class="product__delete-btn"
+                  aria-label="Удалить товар">
+                  <img
+                    class="product__delete-icon"
+                    src="./img/icons/cross.svg"
+                    alt="" />
+                </button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product__img">
+                <img
+                  class="product__pic"
+                  src="./img/products/apple-watch.jpg"
+                  alt="Apple watch" />
+              </div>
+              <div class="product__title">Apple watch</div>
+              <div class="product__count">
+                <div class="count">
+                  <div class="count__box">
+                    <input
+                      type="number"
+                      class="count__input"
+                      min="1"
+                      max="100"
+                      value="1"
+                      aria-label="Количество товара" />
+                  </div>
+                  <div class="count__controls">
+                    <button
+                      type="button"
+                      class="count__up"
+                      aria-label="Увеличить количество">
+                      <img
+                        class="count__icon"
+                        src="./img/icons/icon-up.svg"
+                        alt="" />
+                    </button>
+                    <button
+                      type="button"
+                      class="count__down"
+                      aria-label="Уменьшить количество">
+                      <img
+                        class="count__icon"
+                        src="./img/icons/icon-down.svg"
+                        alt="" />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="product__price">29 000 руб.</div>
+              <div class="product__controls">
+                <button
+                  type="button"
+                  class="product__delete-btn"
+                  aria-label="Удалить товар">
+                  <img
+                    class="product__delete-icon"
+                    src="./img/icons/cross.svg"
+                    alt="" />
+                </button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product__img">
+                <img
+                  class="product__pic"
+                  src="./img/products/mac-pro.jpg"
+                  alt="Mac Pro" />
+              </div>
+              <div class="product__title">Mac Pro</div>
+              <div class="product__count">
+                <div class="count">
+                  <div class="count__box">
+                    <input
+                      type="number"
+                      class="count__input"
+                      min="1"
+                      max="100"
+                      value="1"
+                      aria-label="Количество товара" />
+                  </div>
+                  <div class="count__controls">
+                    <button
+                      type="button"
+                      class="count__up"
+                      aria-label="Увеличить количество">
+                      <img
+                        class="count__icon"
+                        src="./img/icons/icon-up.svg"
+                        alt="" />
+                    </button>
+                    <button
+                      type="button"
+                      class="count__down"
+                      aria-label="Уменьшить количество">
+                      <img
+                        class="count__icon"
+                        src="./img/icons/icon-down.svg"
+                        alt="" />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="product__price">190 000 руб.</div>
+              <div class="product__controls">
+                <button
+                  type="button"
+                  class="product__delete-btn"
+                  aria-label="Удалить товар">
+                  <img
+                    class="product__delete-icon"
+                    src="./img/icons/cross.svg"
+                    alt="" />
+                </button>
+              </div>
+            </article>
+
+            <footer class="cart__footer">
+              <div class="cart__footer-count">3 единицы</div>
+              <div class="cart__footer-price">329 000 руб.</div>
+            </footer>
+          </section>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
